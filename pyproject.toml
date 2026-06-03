@@ -1,0 +1,21 @@
+[project]
+name = "rh-rag"
+version = "0.1.0"
+description = "Local privacy-preserving RH-RAG pipeline using open LLMs"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "marker-pdf>=1.0.0",         # Advanced PDF-to-Markdown conversion
+    "langchain-core>=0.1.0",     # Agent and abstraction framework
+    "langchain-community>=0.1.0",# Community integrations (Chroma, local LLM wrappers)
+    "chromadb>=0.4.0",           # Local vector storage for Dual-Level indices
+    "transformers>=4.38.0",      # For running the local DeBERTa-v3 NLI model
+    "sentence-transformers>=2.5.0", # For generating local BGE-embeddings
+    "torch>=2.2.0",              # Backend for marker and transformers
+    "pydantic>=2.0.0",           # Structured output parsing for plans/claims
+    "langchain-huggingface>=1.2.2",
+    "langchain-ollama>=1.1.0",
+    "accelerate>=1.13.0",
+    "faiss-cpu>=1.14.2",
+    "langchain-text-splitters>=1.1.2",
+]
